@@ -2,7 +2,7 @@ export function Header() {
   return (
     <header>
       <h1>Kharcha Book</h1>
-      <p>My first live app.</p>
+      <p>Write it down. Know where it went.</p>
     </header>
   );
 }
