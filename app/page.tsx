@@ -1,14 +1,11 @@
-import { ExpenseItem } from "@/components/ExpenseItem";
+import { ExpenseBook } from "@/components/ExpenseBook";
 import { Header } from "@/components/Header";
 
 export default function Home() {
   return (
-    <main>
+    <main className="mx-auto max-w-xl p-4">
       <Header />
-      <ul>
-        <ExpenseItem title="Petrol" amount={500} />
-        <ExpenseItem title="Lunch" amount={350} />
-      </ul>
+      <ExpenseBook />
     </main>
   );
 }
